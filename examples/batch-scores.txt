@@ -1,0 +1,34 @@
+a1 [model-a] overall 100.0 (strong) purity 100.0 register 100.0 fluency 100.0 correctness 100.0
+a2 [model-a] overall 100.0 (strong) purity 100.0 register 100.0 fluency 100.0 correctness 100.0
+a3 [model-a] overall 95.5 (strong) purity 100.0 register 100.0 fluency 85.0 correctness 100.0
+  - 3 or more sentences and no connectives (ஆனால், எனவே, மேலும் and friends)
+a4 [model-a] overall 98.3 (strong) purity 93.3 register 100.0 fluency 100.0 correctness 100.0
+  - 1 English word(s): lunch
+a5 [model-a] overall 100.0 (strong) purity 100.0 register 100.0 fluency 100.0 correctness 100.0
+a6 [model-a] overall 99.1 (strong) purity 96.4 register 100.0 fluency 100.0 correctness 100.0
+  - 1 English word(s): OTP
+b1 [model-b] overall 64.5 (weak) purity 100.0 register 0.0 fluency 65.0 correctness 100.0
+  - very short sentences, average 3.8 words
+  - 3 or more sentences and no connectives (ஆனால், எனவே, மேலும் and friends)
+b2 [model-b] overall 32.0 (poor) purity 0.0 register 0.0 fluency 40.0 correctness 100.0
+  - 8 Tanglish word(s) in Latin letters: Apram, aagum, kattalana, la, pannanum, pannunga, unga, varum
+  - 11 English word(s): Fees, Final, First, application, apply, approval, documents, letter
+  - no Tamil words at all, register scored 0
+  - 3 or more sentences and no connectives (ஆனால், எனவே, மேலும் and friends)
+  - fluency capped at 40: no Tamil words to judge
+b3 [model-b] overall 83.0 (usable) purity 100.0 register 50.0 fluency 85.0 correctness 100.0
+  - polite and familiar address mixed in one response (நீங்கள் side and நீ side), register -25
+  - 3 or more sentences and no connectives (ஆனால், எனவே, மேலும் and friends)
+b4 [model-b] overall 78.0 (usable) purity 100.0 register 60.0 fluency 60.0 correctness 100.0
+  - no formal or colloquial markers found, register scored neutral at 60
+  - 2 sentence(s) repeated word for word
+  - 1 three-word phrase(s) repeated
+b5 [model-b] overall 32.0 (poor) purity 0.0 register 0.0 fluency 40.0 correctness 100.0
+  - 25 English word(s): Please, Safety, Workers, a, above, because, can, construction
+  - no Tamil words at all, register scored 0
+  - 3 or more sentences and no connectives (ஆனால், எனவே, மேலும் and friends)
+  - fluency capped at 40: no Tamil words to judge
+b6 [model-b] overall 60.7 (weak) purity 68.8 register 0.0 fluency 85.0 correctness 90.0
+  - 5 English word(s): OTP, bank, call, delete, password
+  - 3 or more sentences and no connectives (ஆனால், எனவே, மேலும் and friends)
+  - no sentence-ending punctuation at the end

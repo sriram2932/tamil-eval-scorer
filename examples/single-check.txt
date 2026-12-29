@@ -1,0 +1,13 @@
+Overall: 70.5 / 100 (usable)
+Target register: formal
+Words: 12 (Tamil 12, Latin 0, mixed 0, numbers 0)
+Sentences: 3, average length 4.0 words
+
+Purity:      100.0  (Tamil script share)
+Register:      0.0  (0 formal marker(s), 2 colloquial)
+Fluency:      85.0  (connectives 0, word variety 1.00)
+Correctness: 100.0  (0 invalid sequence(s))
+Colloquial markers: ரொம்ப, போச்சு
+
+Notes:
+- 3 or more sentences and no connectives (ஆனால், எனவே, மேலும் and friends)
